@@ -38,7 +38,7 @@ export const projects = [
     name: "ContextOps",
     kind: "specification",
     role: "Organizational context governance",
-    status: "v0.1 active",
+    status: "0.2.0",
     repo: `${gh}/ContextOps`,
     summary: "Vendor-neutral framework for governing enterprise AI context across Capture, Curate, Supply, and Renew.",
     docs: [

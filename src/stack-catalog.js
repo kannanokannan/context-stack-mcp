@@ -38,7 +38,7 @@ export const projects = [
     name: "ContextOps",
     kind: "specification",
     role: "Organizational context governance",
-    status: "0.2.0",
+    status: "1.0.0",
     repo: `${gh}/ContextOps`,
     summary: "Vendor-neutral framework for governing enterprise AI context across Capture, Curate, Supply, and Renew.",
     docs: [
@@ -54,7 +54,7 @@ export const projects = [
     name: "ContextBoundary",
     kind: "specification",
     role: "Data egress and action governance",
-    status: "1.0.0",
+    status: "1.1.0",
     repo: `${gh}/ContextBoundary`,
     summary: "Deployment-agnostic egress governance specification for AI data flows, jurisdiction, and vendor zones.",
     docs: [
